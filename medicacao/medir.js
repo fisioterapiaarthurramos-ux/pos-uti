@@ -7,5 +7,5 @@ try{o=JSON.parse(sessionStorage.getItem('utm')||'{}')}catch(e){}
 K.forEach(function(k){if(u.get(k))o[k]=u.get(k).slice(0,120)});try{sessionStorage.setItem('utm',JSON.stringify(o))}catch(e){}
 window.UTM=o;
 document.addEventListener('DOMContentLoaded',function(){
-document.querySelectorAll('a[data-hotmart]').forEach(function(a){var l=new URL(a.href);K.forEach(function(k){if(o[k])l.searchParams.set(k,o[k])});l.searchParams.set('src',a.dataset.hotmart);a.href=l;a.addEventListener('click',function(){fbq('trackCustom','CliqueHotmart',{produto:a.dataset.produto})})})})
+document.querySelectorAll('a[data-hotmart]').forEach(function(a){var l=new URL(a.href);K.forEach(function(k){if(o[k])l.searchParams.set(k,o[k])});l.searchParams.set('src',a.dataset.hotmart);a.href=l;a.addEventListener('click',function(){var c=l.pathname.indexOf('A104828089B')>-1,d={content_ids:[c?'7354264':'7355123'],content_type:'product',content_name:c?'curso_medicamentos_vitaminas':'livro_manual_medicamentos',value:c?1200:47.9,currency:'BRL',num_items:1};fbq('track','InitiateCheckout',d);fbq('trackCustom','CliqueHotmart',{produto:a.dataset.produto})})})})
 })();
