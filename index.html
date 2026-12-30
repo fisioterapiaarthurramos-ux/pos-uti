@@ -7,8 +7,8 @@
      Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pós-Graduação em Terapia Intensiva Adulto | Instituto Educafisio</title>
-<meta name="claude:search" content="Landing page da Pós-Graduação em Fisioterapia em Terapia Intensiva Adulto (UTI) do Instituto Educafisio, reconhecida pelo MEC, com estágio prático na Santa Casa de Sorocaba e turma em março de 2027. Fundo azul-petróleo escuro, monitor animado com indicadores de alunos e gráfico de progressão de carreira. Página de inscrição com botão para WhatsApp.">
-<meta name="description" content="Pós-Graduação em Terapia Intensiva Adulto, reconhecida pelo MEC, com estágio prático na Santa Casa de Sorocaba. Turma em março de 2027.">
+<meta name="claude:search" content="Landing page da Pós-Graduação em Fisioterapia em Terapia Intensiva Adulto (UTI) do Instituto Educafisio, com estágio prático na Santa Casa de Sorocaba e turma em março de 2027. Fundo azul-petróleo escuro, monitor animado com os temas da rotina da UTI. Página de inscrição com botão para WhatsApp.">
+<meta name="description" content="Pós-Graduação em Terapia Intensiva Adulto, com estágio prático na Santa Casa de Sorocaba. Turma em março de 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -87,6 +87,7 @@ h2{font-size:clamp(30px,4.4vw,44px);font-weight:800;letter-spacing:-.015em;max-w
 .final .btn:hover{background:#0b2a37}
 footer{padding:28px 0 40px;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.vit.t2{grid-template-columns:repeat(2,minmax(0,1fr))}.vit.t2 strong{font-size:18px;line-height:1.25}.difs{grid-template-columns:repeat(2,minmax(0,1fr))}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
 .rv.on{opacity:1;transform:none}
 @media(max-width:860px){.hero .wrap,.grid2{grid-template-columns:minmax(0,1fr)}.difs{grid-template-columns:minmax(0,1fr)}.hero{padding-top:96px}}
@@ -111,43 +112,23 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 <main>
 <div class="hero"><div class="wrap">
 <div>
-<div class="tag"><i></i>Pós-graduação reconhecida pelo MEC</div>
+<div class="tag"><i></i>Pós-graduação</div>
 <h1>Fisioterapia em <span>Terapia Intensiva Adulto</span></h1>
-<p class="lead">Aprenda UTI onde ela acontece: teoria com quem vive o paciente crítico e estágio prático na Santa Casa de Sorocaba.</p>
-<div class="ctas"><a class="btn" href="#" data-wa>Garantir minha vaga</a><a class="btn ghost" href="#resultados">Ver resultados</a></div>
+<p class="lead">Teoria com quem vive o paciente crítico e estágio na Santa Casa de Sorocaba.</p>
+<div class="ctas"><a class="btn" href="#" data-wa>Garantir minha vaga</a></div>
 <div class="facts"><span>Início <b>março de 2027</b></span><span>Estágio na <b>Santa Casa de Sorocaba</b></span><span><b>Instituto Educafisio</b></span></div>
 </div>
-<div class="mon" aria-label="Indicadores dos alunos do Instituto Educafisio">
-<div class="top"><span>Monitor de carreira</span><span class="live"><i></i>ao vivo</span></div>
+<div class="mon" aria-label="Temas da rotina da UTI">
+<div class="top"><span>Rotina da UTI</span></div>
 <svg class="ecg" viewBox="0 0 600 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 H90 L105 62 L118 70 H160 L172 76 L184 12 L198 98 L210 70 H260 L280 56 L300 70 H360 L375 62 L388 70 H430 L442 76 L454 12 L468 98 L480 70 H530 L550 56 L570 70 H600"/></svg>
-<div class="vit">
-<div class="v"><small>alunos formados</small><strong data-n="500" data-p="+">0</strong><small>na pós</small></div>
-<div class="v"><small>empregados</small><strong data-n="85" data-s="%">0</strong><small>em hospitais de alto padrão</small></div>
-<div class="v"><small>atuam em</small><strong data-n="15" data-s="%">0</strong><small>atendimento domiciliar</small></div>
+<div class="vit t2">
+<div class="v"><strong>Ventilação mecânica</strong></div>
+<div class="v"><strong>Desmame</strong></div>
+<div class="v"><strong>VNI</strong></div>
+<div class="v"><strong>Mobilização precoce</strong></div>
 </div>
-<div class="src">Dados do Instituto Educafisio.</div>
 </div>
 </div></div>
-
-<section id="resultados" class="alt"><div class="wrap">
-<h2 class="rv">Quem faz a pós do Educafisio chega mais longe</h2>
-<p class="sub rv">Dos mais de 500 fisioterapeutas formados, 85% já estão empregados em hospitais de alto padrão e 15% usam o que aprenderam no atendimento domiciliar.</p>
-<div class="grid2">
-<div class="card rv">
-<svg class="chart" id="ch" role="img" aria-label="Progressão de carreira: fisioterapeuta, pós em UTI, estágio na Santa Casa, hospital de alto padrão"></svg>
-</div>
-<div class="card rv">
-<div class="big" data-n="100" data-s="%">0</div>
-<p style="margin:6px 0 0;color:var(--mut)">dos formados aplicam a pós no trabalho</p>
-<div class="bar" id="bar"><div class="a" data-w="85">85%</div><div class="b" data-w="15">15%</div></div>
-<div class="leg">
-<p><i style="background:var(--teal2)"></i><span><b>85%</b> empregados em hospitais de alto padrão</span></p>
-<p><i style="background:var(--gold)"></i><span><b>15%</b> em atendimento domiciliar com o conhecimento da pós</span></p>
-</div>
-<div class="src">Dados do Instituto Educafisio, mais de 500 alunos formados.</div>
-</div>
-</div>
-</div></section>
 
 <section><div class="wrap">
 <h2 class="rv">O que você vai dominar</h2>
@@ -158,11 +139,10 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 
 <section class="alt"><div class="wrap">
 <h2 class="rv">Por que o Educafisio</h2>
-<p class="sub rv">Objetivo, prático e reconhecido.</p>
+<p class="sub rv">Objetivo e prático.</p>
 <div class="difs">
-<div class="card rv"><div class="dot"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg></div><b>Reconhecida pelo MEC</b><span>Certificado de pós-graduação válido em todo o Brasil.</span></div>
 <div class="card rv"><div class="dot"><svg viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6M12 7v4M10 9h4"/></svg></div><b>Estágio na Santa Casa</b><span>Prática real com paciente crítico na Santa Casa de Sorocaba.</span></div>
-<div class="card rv"><div class="dot"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><b>Foco em empregabilidade</b><span>85% dos formados já trabalham em hospitais de alto padrão.</span></div>
+<div class="card rv"><div class="dot"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><b>Rotina da UTI</b><span>Conteúdo voltado à rotina da UTI: ventilação mecânica, desmame, VNI e mobilização precoce.</span></div>
 </div>
 </div></section>
 
@@ -196,26 +176,11 @@ tabs.innerHTML=topics.map((t,i)=>'<button class="chip" role="tab" id="t'+i+'" ar
 const show=i=>{tabs.querySelectorAll('.chip').forEach((c,j)=>c.setAttribute('aria-selected',j==i));panel.innerHTML='<h3>'+topics[i][0]+'</h3><p>'+topics[i][1]+'</p>'};
 tabs.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)show(+b.id.slice(1))});
 show(0);let ti=0,auto=setInterval(()=>{ti=(ti+1)%topics.length;show(ti)},4500);tabs.addEventListener('click',()=>clearInterval(auto),{once:true});
-const steps=['Fisioterapeuta','Pós em UTI','Estágio na Santa Casa','Hospital de alto padrão'];
-const svg=document.getElementById('ch');let drawn=false;
-const draw=()=>{const W=svg.clientWidth||600,H=300,l=10,r=W-10,b=H-48,tp=30;const xs=steps.map((_,i)=>l+(r-l)*(i+.5)/steps.length),ys=steps.map((_,i)=>b-(b-tp)*(i+1)/steps.length);
-let d='M'+l+' '+b;xs.forEach((x,i)=>{d+=' L'+x+' '+ys[i]});
-const lab=steps.map((s,i)=>{const w=s.split(' ');const half=Math.ceil(w.length/2);const a=w.slice(0,half).join(' '),c=w.slice(half).join(' ');return '<circle cx="'+xs[i]+'" cy="'+ys[i]+'" r="7" fill="#6cc7d9" class="pt" style="opacity:0;transition:opacity .4s '+(0.35*i+.4)+'s"/><text x="'+xs[i]+'" y="'+(b+20)+'" text-anchor="middle">'+a+'</text>'+(c?'<text x="'+xs[i]+'" y="'+(b+36)+'" text-anchor="middle">'+c+'</text>':'')}).join('');
-svg.setAttribute('viewBox','0 0 '+W+' '+H);
-svg.innerHTML='<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#40a3b9" stop-opacity=".45"/><stop offset="1" stop-color="#40a3b9" stop-opacity="0"/></linearGradient></defs><line class="ax" x1="'+l+'" x2="'+r+'" y1="'+b+'" y2="'+b+'"/><path class="ar" d="'+d+' L'+xs[3]+' '+b+' Z" style="opacity:0;transition:opacity 1s .9s"/><path class="ln" d="'+d+'"/>'+lab+'<text class="mt" x="'+(xs[3])+'" y="'+(ys[3]-16)+'" text-anchor="end">mais chances de trabalho</text>';
-const ln=svg.querySelector('.ln'),L=ln.getTotalLength();
-if(!drawn&&!reduce){ln.style.strokeDasharray=L;ln.style.strokeDashoffset=L}
-if(drawn||reduce){svg.querySelectorAll('.pt,.ar').forEach(e=>e.style.opacity=1)}
-};
-const play=()=>{if(drawn)return;drawn=true;const ln=svg.querySelector('.ln');if(!reduce){ln.style.transition='stroke-dashoffset 1.8s ease-out';requestAnimationFrame(()=>ln.style.strokeDashoffset=0)}svg.querySelectorAll('.pt,.ar').forEach(e=>e.style.opacity=1)};
-const ro=new ResizeObserver(()=>{draw();});ro.observe(svg);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);
 if(t.classList.contains('rv'))t.classList.add('on');
 if(t.dataset.n)count(t);
-if(t.id=='ch')play();
-if(t.id=='bar')t.querySelectorAll('div').forEach(x=>x.style.width=x.dataset.w+'%');
 }),{threshold:.3});
-document.querySelectorAll('.rv,[data-n],#ch,#bar').forEach(e=>io.observe(e));
+document.querySelectorAll('.rv,[data-n]').forEach(e=>io.observe(e));
 }
 </script>
 </body>
